@@ -1,0 +1,137 @@
+ANIMALS
+
+lion: 4 letter
+eagle: 5 letter
+whale: 5 letter
+jaguar: 6 letter
+panther: 7 letter
+penguin: 7 letter
+giraffe: 7 letter
+octopus: 7 letter
+cheetah: 7 letter
+dolphin: 7 letter
+leopard: 7 letter
+vulture: 7 letter
+gorilla: 7 letter
+hamster: 7 letter
+peacock: 7 letter
+squirrel: 8 letter
+flamingo: 8 letter
+mongoose: 8 letter
+butterfly: 9 letter
+crocodile: 9 letter
+
+FOOD
+
+apple: 5 letter
+melon: 5 letter
+peach: 5 letter
+mango: 5 letter
+orange: 6 letter
+tomato: 6 letter
+cherry: 6 letter
+walnut: 6 letter
+almond: 6 letter
+avocado: 7 letter
+spinach: 7 letter
+broccoli: 8 letter
+cucumber: 8 letter
+chocolate: 9 letter
+pistachio: 9 letter
+artichoke: 9 letter
+pineapple: 9 letter
+blueberry: 9 letter
+asparagus: 9 letter
+strawberry: 10 letter
+
+COUNTRIES
+
+japan: 5 letter
+brazil: 6 letter
+mexico: 6 letter
+turkey: 6 letter
+norway: 6 letter
+sweden: 6 letter
+hungary: 7 letter
+denmark: 7 letter
+finland: 7 letter
+morocco: 7 letter
+portugal: 8 letter
+colombia: 8 letter
+tanzania: 8 letter
+zimbabwe: 8 letter
+australia: 9 letter
+argentina: 9 letter
+indonesia: 9 letter
+singapore: 9 letter
+kazakhstan: 10 letter
+netherlands: 11 letter
+
+COLORS
+
+blue: 4 letter
+pink: 4 letter
+grey: 4 letter
+teal: 4 letter
+cyan: 4 letter
+green: 5 letter
+white: 5 letter
+black: 5 letter
+brown: 5 letter
+beige: 5 letter
+yellow: 6 letter
+orange: 6 letter
+purple: 6 letter
+indigo: 6 letter
+maroon: 6 letter
+crimson: 7 letter
+scarlet: 7 letter
+magenta: 7 letter
+lavender: 8 letter
+turquoise: 9 letter
+
+JOBS
+
+pilot: 5 letter
+doctor: 6 letter
+lawyer: 6 letter
+teacher: 7 letter
+dentist: 7 letter
+chemist: 7 letter
+surgeon: 7 letter
+engineer: 8 letter
+diplomat: 8 letter
+biologist: 9 letter
+detective: 9 letter
+librarian: 9 letter
+architect: 9 letter
+economist: 9 letter
+astronomer: 10 letter
+pharmacist: 10 letter
+journalist: 10 letter
+accountant: 10 letter
+psychologist: 12 letter
+veterinarian: 12 letter
+
+SPORTS
+
+boxing: 6 letter
+skiing: 6 letter
+tennis: 6 letter
+hockey: 6 letter
+sailing: 7 letter
+cycling: 7 letter
+archery: 7 letter
+fencing: 7 letter
+cricket: 7 letter
+kayaking: 8 letter
+football: 8 letter
+baseball: 8 letter
+swimming: 8 letter
+athletics: 9 letter
+wrestling: 9 letter
+badminton: 9 letter
+basketball: 10 letter
+volleyball: 10 letter
+gymnastics: 10 letter
+weightlifting: 13 letter
